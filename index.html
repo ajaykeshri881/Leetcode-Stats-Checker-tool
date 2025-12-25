@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h3>LeetCode Search</h3>
+        <input type="text" id="username" placeholder="Enter Username">
+        <button onclick="getStats()">Get Stats</button>
+        
+        <!-- Loader -->
+        <div class="loader" id="loader"></div>
+        
+        <h2 id="userTitle">---</h2>
+        <h1 id="total">Total: 0</h1>
+
+        <div class="stats-row">
+            <p style="color: #00b8a3">Easy: <span id="easy">0</span></p>
+            <p style="color: #ffc01e">Med: <span id="medium">0</span></p>
+            <p style="color: #ff375f">Hard: <span id="hard">0</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
